@@ -41,39 +41,38 @@ GAMAP was developed by Martin Schultz and Bob Yantosca at Harvard University\'s 
 the time, they were looking for a way to visualize results from both the GISS--II and GEOS--Chem chemical tracer models, which had different
 output file formats. Rather than forcing both the GISS--II and GEOS--Chem to adhere to a common file format, Martin and Bob wrote GAMAP so that it could read and plot data from both models equally well.
 
-This philosophy of \"customizing GAMAP to fit the model\" continues to drive further GAMAP development today. GAMAP\'s functionality has been extended to include support for the Harvard--FSU model, as well as for empirical data on arbitrary Cartesian grids. GAMAP has also kept pace with the ever-changing [GEOS-Chem model](http://geos-chem.org)), and can now read GEOS--Chem output generated with GEOS--3, and GEOS--4, GEOS--5 or GISS/GCAP meteorological fields. GAMAP has also been extensively modified to take advantage of IDL\'s facilities for reading different types of file formats, including netCDF, HDF, and HDF--EOS.
+This philosophy of \"customizing GAMAP to fit the model\" continues to drive further GAMAP development today. GAMAP\'s functionality has been extended to include support for the Harvard--FSU model, as well as for empirical data on arbitrary Cartesian grids. GAMAP has also kept pace with the ever-changing [GEOS-Chem model](http://geos-chem.org)), and can now read GEOS--Chem output generated with GEOS-3, and GEOS-4, GEOS-5 or GISS/GCAP meteorological fields. GAMAP has also been extensively modified to take advantage of IDL\'s facilities for reading different types of file formats, including netCDF, HDF, and HDF--EOS.
 
 ## Sample GAMAP output
 
 Here are some plots that were created with the GAMAP package. GAMAP can save to a number of file graphic formats, including GIF, JPG, Windows BMP, PNG, TIFF, and PostScript.
 
-![Fig. 8.2](https://github.com/geoschem/gamap-manual/doc/img/fig_8_2.png)
+![Fig. 8.2](https://github.com/geoschem/gamap-manual/tree/main/doc/img/fig_8_2.png)
 
 Smooth pixel plot of GEOS-Chem ozone concentrations
 
-![Figure 8.3](https://github.com/geoschem/gamap-manual/doc/img/fig_8_3.png)
+![Figure 8.3](https://github.com/geoschem/gamap-manual/tree/main/doc/img/fig_8_3.png)
 
 Latitude slice of of GEOS-Chem ozone concentrations
 
-![Figure 8.4](https://github.com/geoschem/gamap-manual/doc/img/fig_8_4.png)
+![Figure 8.4](https://github.com/geoschem/gamap-manual/tree/main/doc/img/fig_8_4.png)
 
 Polar plot of of GEOS-Chem ozone concentrations
 
-![Figure 8.5](https://github.com/geoschem/gamap-manual/doc/img/fig_8_5.png)
+![Figure 8.5](https://github.com/geoschem/gamap-manual/tree/main/doc/img/fig_8_5.png)
 
 Zonal mean contour plot of GEOS-Chem CO concentrations
 
-![Figure 8.6](https://github.com/geoschem/gamap-manual/doc/img/fig_8_6.png)
+![Figure 8.6](https://github.com/geoschem/gamap-manual/tree/main/doc/img/fig_8_6.png)
 
 Multi-panel map plots of GEOS-Chem tracers
 
-![Figure 8.7](https://github.com/geoschem/gamap-manual/doc/img/fig_8_18.png)
+![Figure 8.7](https://github.com/geoschem/gamap-manual/tree/main/doc/img/fig_8_18.png)
 
 4 panel difference plot (created with GAMAP helper routine CTM_PLOTDIFF)
 
-![Figure 8.19](https://github.com/geoschem/gamap-manual/doc/img/fig_8_19.png)
+![Figure 8.19](https://github.com/geoschem/gamap-manual/tree/main/doc/img/fig_8_19.png)
 
 Image maps overlaid with various data (created with GAMAP helper routine CTM_OVERLAY)
 
 Click [HERE](https://github.com/geoschem/gamap-manual/doc/Chapter_8.html) to learn more about how these plots were created. In addition to these static images, GAMAP can also produce animations of timeseries output.
-
