@@ -1,6 +1,4 @@
-# 1. Introduction to GAMAP
-
-## 1.1 Overview
+# 1.1 Overview
 
 GAMAP, the Global Atmospheric Model (output) Analysis Package, is a
 collection of programs which facilitates analysis of CTM (Chemical Transport Model) data. The [distribution
@@ -55,7 +53,7 @@ improvements you make (and of errors you find and correct). Please
 understand that we can give only minimal support beyond this document to
 external users.
 
-## 1.2 Summary of new features in GAMAP
+# 1.2 Summary of new features in GAMAP
 
 Here is a summary of the most important changes in GAMAP since v1-50.
 For a more detailed list of revisions and documentation, please see
