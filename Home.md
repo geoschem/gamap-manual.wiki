@@ -47,31 +47,31 @@ This philosophy of \"customizing GAMAP to fit the model\" continues to drive fur
 
 Here are some plots that were created with the GAMAP package. GAMAP can save to a number of file graphic formats, including GIF, JPG, Windows BMP, PNG, TIFF, and PostScript.
 
-![Fig. 8.2](https://github.com/geoschem/gamap-manual/tree/main/doc/img/fig_8_2.png)
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_2.png|alt=Figure_8.2]]
 
 Smooth pixel plot of GEOS-Chem ozone concentrations
 
-![Figure 8.3](https://github.com/geoschem/gamap-manual/tree/main/doc/img/fig_8_3.png)
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_3.png|alt=Figure_8.3]]
 
 Latitude slice of of GEOS-Chem ozone concentrations
 
-![Figure 8.4](https://github.com/geoschem/gamap-manual/tree/main/doc/img/fig_8_4.png)
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_4.png|alt=Figure_8.4]]
 
 Polar plot of of GEOS-Chem ozone concentrations
 
-![Figure 8.5](https://github.com/geoschem/gamap-manual/tree/main/doc/img/fig_8_5.png)
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_5.png|alt=Figure_8.5]]
 
 Zonal mean contour plot of GEOS-Chem CO concentrations
 
-![Figure 8.6](https://github.com/geoschem/gamap-manual/tree/main/doc/img/fig_8_6.png)
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_6.png|alt=Figure_8.6]]
 
 Multi-panel map plots of GEOS-Chem tracers
 
-![Figure 8.7](https://github.com/geoschem/gamap-manual/tree/main/doc/img/fig_8_18.png)
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_18.png|alt=Figure_8.7]]
 
 4 panel difference plot (created with GAMAP helper routine CTM_PLOTDIFF)
 
-![Figure 8.19](https://github.com/geoschem/gamap-manual/tree/main/doc/img/fig_8_19.png)
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_19.png|alt=Figure_8.19]]
 
 Image maps overlaid with various data (created with GAMAP helper routine CTM_OVERLAY)
 
