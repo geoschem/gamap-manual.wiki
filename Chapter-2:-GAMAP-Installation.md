@@ -84,7 +84,7 @@ $     git clone https://bitbucket.org/gcst/gamap2.git new_gamap2
 For a complete list of all GAMAP routines, as well as the relevant
 documentation, please see [Chapter 5](Chapter_5.html).
 
-### 2.2.1 A little more information]{.size16bi}
+### 2.2.1 A little more information]
 
 Some programs were included from other authors, including David
 Fanning\'s [TVIMAGE](by_alphabet/gamap_t.html#TVIMAGE),
