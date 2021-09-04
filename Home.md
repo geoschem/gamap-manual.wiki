@@ -1,9 +1,7 @@
 # GAMAP Global Atmospheric Model Analysis Package
 
-  - Version 2.17
-  - Last Updated 24 Jan 2014 
-    
-**NOTE: GAMAP is no longer being actively developed.  We shall preserve these manual pages for reference.**
+  - **Version 2.19 (Dec 2016)**
+  - **NOTE: GAMAP is no longer being actively developed.  We shall preserve these manual pages for reference.**
 
 ## What is GAMAP?
 
