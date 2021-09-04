@@ -1,6 +1,4 @@
-# Chapter 2: GAMAP Installation
-
-## 2.1 General setup
+# 2.1 General setup
 
 Before we can use the GAMAP package, we must now ensure that our system
 is set up to use IDL. We shall assume that you will use GAMAP on a Unix
@@ -38,7 +36,7 @@ post](http://wiki.geos-chem.org/General_GAMAP_usage#Problems_with_Windows_7)
 on our [General GAMAP
 Usage](http://wiki.geos-chem.org/General_GAMAP_usage) wiki page.
 
-## 2.2 Installing the GAMAP directories
+# 2.2 Installing the GAMAP directories
 
 The GAMAP source code repository has now been migrated from CVS to Git,
 and is now available for remote download. (Git is an open-source version
@@ -84,7 +82,7 @@ $     git clone https://bitbucket.org/gcst/gamap2.git new_gamap2
 For a complete list of all GAMAP routines, as well as the relevant
 documentation, please see [Chapter 5](Chapter_5.html).
 
-### 2.2.1 A little more information]
+## 2.2.1 A little more information
 
 Some programs were included from other authors, including David
 Fanning\'s [TVIMAGE](by_alphabet/gamap_t.html#TVIMAGE),
@@ -109,19 +107,11 @@ Finally, let us recommend the
 really want to learn about IDL.
 
 
-## 2.3 The idl_startup.pro file
+# 2.3 The idl_startup.pro file
 
-Now that we have installed the GAMAP directory structure into our[
-\~/IDL ]{.courier16}directory, let us take a further look at the [
-idl_startup.pro ]{.courier16}file. This file is executed whenever an IDL
-session is started. It defines various quantities (such as the default
-colortable) which will be used in the IDL session.
+Now that we have installed the GAMAP directory structure into our \~/IDL ]directory, let us take a further look at the idl_startup.pro file. This file is executed whenever an IDL session is started. It defines various quantities (such as the default colortable) which will be used in the IDL session.
 
-A default idl_startup.pro file is contained in the gamap2/idl_startup
-directory. It is recommended to copy this file to your \~/IDL directory.
-Also make sure that your[ .cshrc ]{.courier16}file contains the
-defintion of the IDL_STARTUP environment variable as described above in
-[Chapter 2.1](#2.1)).
+A default idl_startup.pro file is contained in the `gamap2/idl_startup` directory. It is recommended to copy this file to your \~/IDL directory. Also make sure that your `~/.bashrc` file contains the defintion of the `IDL_STARTUP` environment variable as described above in Chapter 2.1
 
 The idl_startup.pro file looks like this:
 
