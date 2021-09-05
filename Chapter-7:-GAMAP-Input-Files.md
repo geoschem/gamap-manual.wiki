@@ -6,33 +6,36 @@ Click [HERE](https://bitbucket.org/gcst/gamap2/src/master/input_files/gamap.defa
 
 The switches that can be set in `gamap.defaults` are as follows:
 
-`MODELNAME`
+### MODELNAME
 
-String containing the default model name, grid resolution number of layers. GAMAP will use `MODELNAME` as the default model type when prompting the user to select a model.  Valid entries for MODELNAME are `GISS\_II\_PRIME 4x5 (23L)`, `GEOS1 2x2.5 (20L)`, etc. Any number of spaces are allowed between the individual words. |
+String containing the default model name, grid resolution number of layers. GAMAP will use `MODELNAME` as the default model type when prompting the user to select a model.  Valid entries for MODELNAME are `GISS\_II\_PRIME 4x5 (23L)`, `GEOS1 2x2.5 (20L)`, etc. Any number of spaces are allowed between the individual words. 
 
-`FILEMASK`
+### FILEMASK
 
 Default filemask for input files.  GAMAP will use `FILEMASK` when prompting the user to select a file via the dialog box.  In                       order to tell GAMAP to read/write files to/from the current directory, you can set filemask to `./`.
 
-`DO_POSTSCRIPT`
+### DO_POSTSCRIPT
 
 Flag for determining whether or not to create PostScript output. Valid entries for `DO_POSTSCRIPT` are `0` (never create PostScript output), `1` (always create PostScript output) or `*QUERY` (ask the user each time whether or not to create PostScript output) . Recommended value: `*QUERY`.
 
-`PS_FILENAME`
+### PS_FILENAME
+
 Default PostScript file name where output will be sent.  Valid entries for `PS_FILENAME` are a file path (such as `~/IDL/myfile.ps`) or `*QUERY` (which will prompt the user to supply a file name each time). If `*QUERY` is selected, then `PS_FILENAME` will have a default value of `idl.ps`, which the user can change if so desired.
 
-`TIMESTAMP`
+### TIMESTAMP
 
 Flag for determining whether or not to place a timestamp on the PostScript output. Valid entries for `TIMESTAMP` are `0` (never), `1` 
 (always), or `*QUERY` (ask the user each time).  Recommended value: `0`.
 					  
-`DO_GIF`             
+### DO_GIF
+            
 Flag for determining whether or not to save output to GIF Files. Valid entries for `DO_GIF` are `0` (never), `1` (always), or `*QUERY`
 (ask the user each time). Recommended value: `*QUERY`
 
 NOTE: the switches `DO_JPEG`, `DO_BMP`, `DO_PNG`, `DO_PICT`, `DO_TIFF` work in exactly the same way as `DO_GIF`.
 
-`GIF_FILENAME`
+### GIF_FILENAME
+
 Default GIF file name where output will be sent.  Valid entries for `GIF_FILENAME` are a file path (such as `~/IDL/mygif.gif`) or `*QUERY` (which will prompt the user to supply a file name each time). If `*QUERY` is selected, then `GIF_FILENAME` will have a default                       value of `frame%NNN%`, which the user can change if so desired. The token `%NNN%` will be replaced with a counting index, such as                       001, 002, etc.  Recommended value: `*QUERY`.
 
 NOTE: the switches `JPEG_FILENAME`, `BMP_FILENAME`, `PNG_FILENAME`, `PICT_FILENAME`, and `TIFF_FILENAME` work in the same way as `GIF_FILENAME`.
