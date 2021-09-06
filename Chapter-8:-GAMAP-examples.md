@@ -134,7 +134,7 @@ self-explanatory.
 
 # 8.2 Longitude-latitude tracer map, averaging over 10 vertical levels
 
-[[https://github.com/geoschem/gamap-manual/doc/img/fig_8_2.png]|alt=Figure_8.2]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_2.png|alt=Figure_8.2]]
 
 This above plot is similar to that of Chapter 8.1], only instead
 of a single level, we are averaging data over 10 vertical levels.
@@ -208,7 +208,7 @@ as last time. This is a great timesaver.
 
 # 8.3 Longitude line plot of data averaged over latitude and altitude
 
-[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_3.png]|alt=Figure_8.3]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_3.png|alt=Figure_8.3]
 
 With GAMAP you can average (or total) in more than one dimension at the
 same time. The above plot is a line plot (using the same data as in
@@ -322,8 +322,6 @@ Your Choice ==> 2
 
 Pick filled contours (option 2) and then hit return. Your plot will look
 like the one pictured above.
-
-![](img/black_rule.jpg){width="30%" height="2"}
 
 ***NOTE:*** We also recommend that you take a moment to run the GAMAP
 example routines
