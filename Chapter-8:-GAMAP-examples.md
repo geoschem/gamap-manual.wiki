@@ -14,7 +14,7 @@ useful examples!
 
 # 8.1 Longitude-latitude tracer map for a single model vertical
 
-[[https://github.com/geoschem/gamap-manual/doc/img/fig_8_1.png|alt=Figure_8.1]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_1.png|alt=Figure_8.1]]
 
 Let us use the WHITE--BLUE custom colortable:
 
@@ -208,7 +208,7 @@ as last time. This is a great timesaver.
 
 # 8.3 Longitude line plot of data averaged over latitude and altitude
 
-[[https://github.com/geoschem/gamap-manual/doc/img/fig_8_3.png]|alt=Figure_8.3]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_3.png]|alt=Figure_8.3]
 
 With GAMAP you can average (or total) in more than one dimension at the
 same time. The above plot is a line plot (using the same data as in
