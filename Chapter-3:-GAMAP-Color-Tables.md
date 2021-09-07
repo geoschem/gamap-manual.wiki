@@ -236,21 +236,21 @@ colors that were defined in GAMAP v2-11 and prior versions:
 
  12              Gray 85%                Gray 85%
 
- 13              Gray 67%               Gray 67%
-                 (aka "Dark Gray")     (aka "Dark Gray")
+ 13              Gray 67%                Gray 67%
+                 (aka "Dark Gray")       (aka "Dark Gray")
 
- 14              Gray 50%               Gray 50%
-                 (aka "Medium Gray")   (aka "Medium Gray")
+ 14              Gray 50%                Gray 50%
+                 (aka "Medium Gray")     (aka "Medium Gray")
 
- 15              Gray 33%               Gray 33%
-                 (aka "Gray", "Light  (aka "Gray", "Light
-                 Gray")                 Gray")
+ 15              Gray 33%                Gray 33%
+                 (aka "Gray", "Light     (aka "Gray", "Light
+                 Gray")                  Gray")
 
  16              Gray 15%                Gray 15%
 
- 17              Undefined              Undefined
+ 17              Undefined               Undefined
                  currently set to        currently set to
-                 "white"               "white"
+                 "white"                 "white"
  ------ ------ ------
 ```
 
@@ -817,9 +817,11 @@ MYCT will print:
 ```
 
 Color index numbers (with drawing colors):
+
 [[https://github.com/geoschem/gamap-manual/blob/main/doc/img/WhBu_v211.png|alt=WhBu_v211]]
 
 Color shade plot:
+
 [[https://github.com/geoschem/gamap-manual/blob/main/doc/img/WhBu_plot.png|alt=WhBu_plot]]
 
 The WHITE-BLUE and WHITE-RED colortables (10 colors) are suitable for
