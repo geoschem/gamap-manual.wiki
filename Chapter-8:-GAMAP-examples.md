@@ -255,7 +255,7 @@ have to worry about 1/2 size polar boxes.
 
 # 8.4 Polar plot with filled contours
 
-[[https://github.com/geoschem/gamap-manual/doc/img/fig_8_4.png|alt="Figure_8.4]]
+[[https://github.com/geoschem/gamap-manual/doc/img/fig_8_4.png|alt=Figure_8.4]]
 
 It is also possible to make a polar plot with GAMAP. Let us use the same
 data ranges as in Chapter 8.3
