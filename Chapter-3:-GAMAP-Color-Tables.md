@@ -130,7 +130,7 @@ sample plot to display the color table that we have selected. In the
 plot below we have selected table #4 (Blue/Green/Red/Yellow) with 6
 colors.
 
-[[https://github.com/gamap-manual/blob/main/doc/img/fig_3_2_2.png|alt=fig_3.2.2]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_3_2_2.png|alt=fig_3.2.2]]
 
 NOTE: The qualitiative *ColorBrewer* color tables (#68 - #125) disregard
 the `NCOLORS` keyword. The number of colors (which is stored in
@@ -151,7 +151,7 @@ IDL> tvmap, dist(20,20), /sample, /cbv
 ```
 will yield this plot with only 3 colors:
 
-[[https://github.com/gamap-manual/blob/main/doc/img/fig_3_2_2b.png|alt=Fig_3.2.2]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_3_2_2b.png|alt=Fig_3.2.2]]
 
 ## 3.2.3  MYCT\'s \"drawing colors\"
 
@@ -166,7 +166,7 @@ IDL> cindex
 ```
 which would produce the following plot:
 
-[[https://github.com/gamap-manual/blob/main/doc/img/WhGrYlRd_v211.png|alt=WGYL_color_table]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/WhGrYlRd_v211.png|alt=WGYL_color_table]]
 
 In the plot above, each color is printed, along with its corresponding
 color index number (i.e. the white numbers that are superimposed on each
@@ -191,7 +191,7 @@ indices #18 thru #37 for these colors. Color #18 is also known as the
 In older versions of GAMAP (v2-11 and prior), the default MYCT drawing
 colors used to be brighter, as shown in this plot:
 
-[[https://github.com/gamap-manual/blob/main/doc/img/WhyGrYlRd.png|alt=old_WGYL_color_table]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/WhyGrYlRd.png|alt=old_WGYL_color_table]]
 
 However, these brighter drawing colors tended to become \"washed out\"
 on the newer computer displays. Since GAMAP v2-11, we have redefined
@@ -282,7 +282,7 @@ IDL> myct, /WhGrYlRd, /reverse
 IDL> cindex
 ```
 
-[[https://github.com/gamap-manual/blob/main/doc/img/fig_3_2_4a.png|alt=Figure_3.2.4a]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_3_2_4a.png|alt=Figure_3.2.4a]]
 
 The `RANGE` keyword lets you clip bottom/top of the initial color
 table, within 0-1:
@@ -291,7 +291,7 @@ table, within 0-1:
 IDL> myct, /WhGrYlRd, Range=[0.2, 0.8]
 IDL> cindex
 
-[[https://github.com/gamap-manual/blob/main/doc/img/fig_3_2_4.png|alt=Figure_3.2.4]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_3_2_4.png|alt=Figure_3.2.4]]
 ```
 
 The `VALUE` keyword lets you lower the brightness of the color table
@@ -302,7 +302,7 @@ IDL> myct, /WhGrYlRd, value=0.8
 IDL> cindex
 ```
 
-[[https://github.com/gamap-manual/blob/main/doc/img/fig_3_2_4c.png|alt=Figure_3_2_4c]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_3_2_4c.png|alt=Figure_3_2_4c]]
 
 The `SATURATION` keyword lets you lower the color saturation (0:
 darkest, 1: brightest). The default is 1.
@@ -312,7 +312,7 @@ IDL> myct, /WhGrYlRd, saturation=0.5
 IDL> cindex
 ```
 
-[[https://github.com/gamap-manual/blob/main/doc/img/fig_3_2_4d.png|alt=Figure_3.2.4d]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_3_2_4d.png|alt=Figure_3.2.4d]]
 
 Note: The `/REVERSE`, `RANGE`, `VALUE`, and `SATURATION`
 keywords take effect once a table is loaded. If you load a table
@@ -496,7 +496,7 @@ IDL> oplot, findgen(50)*2, psym=sym(1), color=!MYCT.RED
 
 which will generate this plot:
 
-[[https://github.com/gamap-manual/blob/main/doc/img/fig_3.2.5.png|alt=Figure_3.2.5]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_3.2.5.png|alt=Figure_3.2.5]]
 
 ## 3.2.6 Specifying the default color table when you start IDL
 
@@ -584,7 +584,7 @@ IDL> myct, 'RdBu'
 IDL> tvmap, dist(20,20), /sample, /cbv
 ```
 
-[[https://github.com/gamap-manual/blob/main/doc/img/fig_3_3_1a.png|alt=Figure_3.3.1a]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_3_3_1a.png|alt=Figure_3.3.1a]]
 
 For color tables such as these, MYCT can add the middle color with the
 `/MIDCOLORPRESENT` keyword. With an odd number of colors, the middle
@@ -594,7 +594,7 @@ color saddles the center of the color bar as expected:\
 IDL> myct, 'RdBu', ncolors=7, /MidColorPresent
 IDL> tvmap, data, /sample, /cbv
 ```
-[[https://github.com/gamap-manual/blob/main/doc/img/fig_3_3_1b.png|alt=Figure_3.3.1ba]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_3_3_1b.png|alt=Figure_3.3.1ba]]
 
 If you are using an even number of colors, there is usually no middle
 color to show. Using `/MIDCOLORPRESENT` keyword will insert the
@@ -604,7 +604,7 @@ middle color twice, once on each side of the middle of the bar.
 IDL> myct, 'RdBu', ncolors=14, MidColorPresent
 IDL> tvmap, data, /sample, /cbv, div=3
 ```
-[[https://github.com/gamap-manual/blob/main/doc/img/fig_3_3_1c.png|alt=Figure_3.3.1c]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_3_3_1c.png|alt=Figure_3.3.1c]]
 
 NOTE: If you call MYCT with:
 
@@ -634,11 +634,11 @@ IDL> myct, /BuWhRd, /verbose
 
 Color index numbers (with drawing colors):
 
-[[https://github.com/gamap-manual/blob/main/doc/img/BuWhRd_v211.png|alt=BuWhRd_v211]]
+[[https://github.com/geoschemgamap-manual/blob/main/doc/img/BuWhRd_v211.png|alt=BuWhRd_v211]]
 
 Color shade plot:
 
-[[https://github.com/gamap-manual/blob/main/doc/img/BuWhRd_plot.png|alt=BuWhRd_plot]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/BuWhRd_plot.png|alt=BuWhRd_plot]]
 
 Note that the BLUE-WHITE-RED (27 colors) table tends to saturate at
 the maximum and minimum values. This may cause problems when converting
@@ -650,9 +650,7 @@ we recommend using BLUE-WHITE-WHITE-RED instead.
 ```console
 IDL> myct, /BuWhWhRd, /berbose
 ```
-
 or
-
 ```console
 IDL> myct, /DIFF, /verbose
 ```
@@ -669,11 +667,11 @@ MYCT will print:
 
 Color index numbers (with drawing colors):
 
-[[https://github.com/gamap-manual/blob/main/doc/img/BuWhWhRd_v211.png|alt=BuWhWhRd_v211]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/BuWhWhRd_v211.png|alt=BuWhWhRd_v211]]
 
 Color shade plot:
 
-[[https://github.com/gamap-manual/blob/main/doc/img/BuWhWhRd_plot|alt=BuWhWhRd_plot]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/BuWhWhRd_plot|alt=BuWhWhRd_plot]]
 
 The BLUE-WHITE-WHITE-RED colortable was constructed by concatenating
 the reverse of the WHITE-BLUE colortable with the WHITE-RED colortable
@@ -702,11 +700,11 @@ IDL> myct, /BuYlRd, /verbose
 
 Color index numbers (with drawing colors):
 
-[[https://github.com/gamap-manual/blob/main/doc/img/BuYlRd_v211.png|alt=BuYlRd_v211]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/BuYlRd_v211.png|alt=BuYlRd_v211]]
 
 Color shade plot:
 
-[[https://github.com/gamap-manual/blob/main/doc/img/BuYlRd_plot.png|alt=BuYlRd_plot]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/BuYlRd_plot.png|alt=BuYlRd_plot]]
 
 The BLUE-YELLOW-RED color table contains 6 gradations of blues and 6
 gradations of reds (12 colors total). However, there is no \"center\"
@@ -730,11 +728,11 @@ MYCT will print:
 
 Color index numbers (with drawing colors):
 
-[[https://github.com/gamap-manual/blob/main/doc/img/BuYlYlRd_v211.png|alt=BuYlYlRd_v211]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/BuYlYlRd_v211.png|alt=BuYlYlRd_v211]]
 
 Color shade plot:
 
-[[https://github.com/gamap-manual/blob/main/doc/img/BuYlYlRd_plot.png|alt=BuYlYlRd_plot]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/BuYlYlRd_plot.png|alt=BuYlYlRd_plot]]
 
 The BLUE-YELLOW-YELLOW-RED table has 5 divisions of blues & reds
 separated by 2 yellow center colors (12 colors total). As with
@@ -760,11 +758,11 @@ MYCT will print:
 
 Color index numbers (with drawing colors):
 
-[[https://github.com/gamap-manual/blob/main/doc/img/DIAL_v211.png|alt=DIAL_v211]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/DIAL_v211.png|alt=DIAL_v211]]
 
 Color shade plot:
 
-[[https://github.com/gamap-manual/blob/main/doc/img/DIAL_plot.png|alt=DIAL_plot]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/DIAL_plot.png|alt=DIAL_plot]]
 
 The DIAL colortable was developed by Ed Browell for use in displaying
 lidar output data. It is a useful colortable for showing data with a
@@ -819,10 +817,10 @@ MYCT will print:
 ```
 
 Color index numbers (with drawing colors):
-[[https://github.com/gamap-manual/blob/main/doc/img/WhBu_v211.png|alt=WhBu_v211]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/WhBu_v211.png|alt=WhBu_v211]]
 
 Color shade plot:
-[[https://github.com/gamap-manual/blob/main/doc/img/WhBu_plot.png|alt=WhBu_plot]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/WhBu_plot.png|alt=WhBu_plot]]
 
 The WHITE-BLUE and WHITE-RED colortables (10 colors) are suitable for
 plotting data which monotonically increases from zero to some maximum
@@ -841,11 +839,11 @@ MYCT will print:]
 
 Color index numbers (with drawing colors):]
 
-[[https://github.com/gamap-manual/blob/main/doc/img/WhRd_v211.png|alt=WhRd_v211]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/WhRd_v211.png|alt=WhRd_v211]]
 
 Color shade plot:
 
-[[https://github.com/gamap-manual/blob/main/doc/img/WhRd_plot.png|alt=WhRd_plot]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/WhRd_plot.png|alt=WhRd_plot]]
 
 The WHITE-BLUE and WHITE-RED colortables (10 colors) are suitable for
 plotting data which monotonically increases from zero to some maximum
@@ -868,11 +866,11 @@ MYCT will print:
 
 Color index numbers (with drawing colors):
 
-[[https://github.com/gamap-manual/blob/main/doc/img/ModSpec_v211.png|alt=ModSpec_v211]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/ModSpec_v211.png|alt=ModSpec_v211]]
 
-[Color shade plot:]{.ul}
+Color shade plot:
 
-[[https://github.com/gamap-manual/blob/main/doc/img/ModSpec_plot.png|alt=ModSpec_plot]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/ModSpec_plot.png|alt=ModSpec_plot]]
 
 The MODIFIED SPECTRUM (ModSpec) color table contains 11 continuous color
 gradations from blue to red, with yellow in the center. ModSpec is very
@@ -896,11 +894,11 @@ MYCT will print:
 
 Color index numbers (with drawing colors):
 
-[[https://github.com/gamap-manual/blob/main/doc/img/WhGrYlRd_v211.png|alt=WhGrYlRd_v211]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/WhGrYlRd_v211.png|alt=WhGrYlRd_v211]]
 
 Color shade plot:
 
-[[https://github.com/gamap-manual/blob/main/doc/img/WhGrYlRd_plot.png|alt=WhGrYlRd_v211]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/WhGrYlRd_plot.png|alt=WhGrYlRd_v211]]
 
 The WHITE-GREEN-YELLOW-RED has the first color index as white, with
 the remainder being 19 continuous gradations from blue to red. this is a
@@ -924,11 +922,11 @@ MYCT will print:
 
 Color index numbers (with drawing colors):
 
-[[https://github.com/gamap-manual/blob/main/doc/img/WhGyBk.png|alt=WhGyBk_v211.png]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/WhGyBk.png|alt=WhGyBk_v211.png]]
 
 Color shade plot:
 
-[[https://github.com/gamap-manual/blob/main/doc/img/WhGyBk_plot.png|alt=WhGyBk_plot]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/WhGyBk_plot.png|alt=WhGyBk_plot]]
 
 WHITE-GRAY-BLACK is a grayscale colortable with 10 gradations from
 white to black. This colortable may not saturate as much as the standard
@@ -1021,7 +1019,7 @@ IDL> myct, /WhGrYlRd
 IDL> cindex
 ```
 
-[[http://github.com/gamap-manual/blob/main/doc/img/WhGrYlRd_v211.png|alt=WhGrYlRd_v211]]
+[[http://github.com/geoschem/gamap-manual/blob/main/doc/img/WhGrYlRd_v211.png|alt=WhGrYlRd_v211]]
 
 `CINDEX` is useful to visually examine the color table that is currently
 loaded, but cannot be used to include a colorbar on a plot.
@@ -1037,7 +1035,7 @@ IDL> myct, 'YlOrBr', ncolors=14
 IDL> colorbar, divisions=8
 ```
 
-[[http://github.com/gamap-manual/blob/main/doc/img/fig_3_4_2a.png|alt=Figure_3.4_2a]]
+[[http://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_3_4_2a.png|alt=Figure_3.4_2a]]
 
 This will place a colorbar in a default location (i.e. at the bottom of
 the plotting window, in order to leave room for the plot window. In this
@@ -1053,7 +1051,7 @@ with the `POSITION` keyword, as shown here:
 IDL> colorbar, divisions=8, position=[ 0.1, 0.1, 0.9, 0.8 ]
 ```
 
-[[http://github.com/gamap-manual/blob/main/doc/img/fig_3.4_2b.png|alt="Figure_3.4.2b]]
+[[http://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_3.4_2b.png|alt="Figure_3.4.2b]]
 
 The POSITION keyword accepts values in terms of the fraction of the
 plotting window. The coordinates start at the bottom left corner. In the
@@ -1072,7 +1070,7 @@ Chapter 3.3.1:
 IDL> myct, 'RdBu', ncolors=14, MidColorPresent
 IDL> tvmap, data, /sample, /cbvertical, div=3
 ```
-[[http://github.com/gamap-manual/blob/main/doc/img/fig_3.3_1.png|alt=Figure_3.3.1]]
+[[http://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_3.3_1.png|alt=Figure_3.3.1]]
 
 Here we called `TVMAP` to create a sample plot. We used the
 `/CBVERTICAL` keyword to place the colorbar in the vertical rather
@@ -1114,7 +1112,7 @@ tvmap, Dist(19,19), /Sample, /CBar,     $
 
 This will produce the following plot:
 
-[[http://github.com/gamap-manual/blob/main/doc/img/colorbar_ndiv.png|alt=colorbar_ndiv]]
+[[http://github.com/geoschem/gamap-manual/blob/main/doc/img/colorbar_ndiv.png|alt=colorbar_ndiv]]
 
 Note that in the right panel the colorbar tickmarks ONLY occur at the
 interval between 2 different colors, whereas in the left panel, they do
@@ -1129,40 +1127,40 @@ chooses a suitable power of 10 and prints the multiplicative factor in
 the colorbar units. This is like the default behavior of Matlab plot
 command. The attached png file illustrates this new feature.
 
-[[http://github.com/gamap-manual/blob/main/doc/img/tvmap-cbscale.png|alt=tvmap-cbscale]]
+[[http://github.com/geoschem/gamap-manual/blob/main/doc/img/tvmap-cbscale.png|alt=tvmap-cbscale]]
 
 ## 3.5. Color Table References
 
 *GAMAP color table file and its basic usage* by P. Le Sager and R.
 Yantosca
 
--   <http://wiki.seas.harvard.edu/geos-chem/index.php/Image:Gamap_color_table_file.pdf>
+  -   <http://wiki.seas.harvard.edu/geos-chem/index.php/Image:Gamap_color_table_file.pdf>
 
 [Working With Color in IDL]{.size16i} by Chris Holmes
 
--   <http://acmg.seas.harvard.edu/forum_files/cdh_ColorInIDL.pdf>
+  -   <http://acmg.seas.harvard.edu/forum_files/cdh_ColorInIDL.pdf>
 
 [Working With Color]{.size16i} by David Fanning
 
--   <http://www.dfanning.com/color_tips/working_with_color.pdf>
+  -   <http://www.dfanning.com/color_tips/working_with_color.pdf>
 
 Light, A., and P.J. Bartlein. [The end of the rainbow? Color schemes for
 improved data graphics.]{.size16i} [EOS Transactions of the American
 Geophysical Union]{.ul}, 85(40), 385.
 
--   <http://geography.uoregon.edu/datagraphics/EOS/Light&Bartlein.pdf>
+  -   <http://geography.uoregon.edu/datagraphics/EOS/Light&Bartlein.pdf>
 
 Color and Graphics with GAMAP on the GEOS-Chem wiki
 
--   <http://wiki.geos-chem.org/Color_and_graphics_with_GAMAP>
+  -   <http://wiki.geos-chem.org/Color_and_graphics_with_GAMAP>
 
 The ColorBrewer Package
 
--   [www.colorbrewer.org](http://www.colorbrewer.org)
--   [An MS Excel Spreadsheet with ColorBrewer color table
-    definitions](http://www.personal.psu.edu/cab38/ColorBrewer/ColorBrewer_RGB.html)
+  -   [www.colorbrewer.org](http://www.colorbrewer.org)
+  -   [An MS Excel Spreadsheet with ColorBrewer color table
+      definitions](http://www.personal.psu.edu/cab38/ColorBrewer/ColorBrewer_RGB.html)
 
-[]{#license}Color Brewer License Info:
+# Color Brewer License Info:
 
 Licensed under the Apache License, Version 2.0 (the \"License\"); you
 may not use this file except in compliance with the License. You may
