@@ -236,7 +236,7 @@ Do you want to average or total the data?
 
 GAMAP will respond with:
 
-```cpmsp;e
+```console
 %Selected data is 1-D. Data averaged over [Latitude,Altitude].
 %GAMAP will create a line plot.
 ```
@@ -335,11 +335,11 @@ The following plot, which illustrates some of GAMAP\'s newer polar plot
 options, was created with
 [EXAMPLE_TVMAP](by_category/GamapExamples.html#EXAMPLE_TVMAP):
 
-![](img/fig_8_4_1.png)
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_4_1.png|alt=Figure_8.4.1]]
 
 # 8.5 Zonal mean contour plot
 
-![](img/fig_8_5.png)
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_5.png|alt=Figure_8.5]]
 
 In this example will create a zonal mean contour plot for Carbon
 Monoxide. We will explicitly define our contour levels.
@@ -368,7 +368,6 @@ Enter latitude or latitude range (default : 0..90, Q=Quit) -90 90
 Do you want to average or total the data?
 (0=No averaging, 1=lon, 2=lat, 4=alt, 8=Total, Q=Quit, Default=0) 1
 ```
-
 Now since we are making a 2-D plot (averaging over longitudes), we will
 be prompted with the following question once more. Select colored
 contour lines:
@@ -390,7 +389,7 @@ similar plot style.
 
 # 8.6 Multipanel map plots
 
-![](img/fig_8_6.png){width="640" height="512"}
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_6.png|alt=Figure_8.6]]
 
 You can also place more than one GAMAP plot on a page with the
 [MULTIPANEL](by_alphabet/gamap_m.html#MULTIPANEL) routine.
@@ -455,10 +454,9 @@ Select 2-D Plot Type:
 
 Your Choice ==4
 ```
-
 # 8.7 Multipanel plots with top title
 
-![](img/fig_8_7_1.png){width="640" height="512"}
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_7_1.png|alt=Figure_8.7.1]]
 
 It is also possible to put title string atop a multi-panel plot.
 
@@ -515,7 +513,7 @@ routine \"gamap.pro\" to make a multi-panel plot. In this case, we use
 several other GAMAP routines (i.e. TVMAP, MULTIPANEL, SCREEN2PNG)
 separately.
 
-![](img/fig_8_7_2.png){width="800" height="600"}
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_7_2.png|alt=Figure_8.7.2]]
 
 ```IDL
 pro multipanel_test
@@ -666,7 +664,7 @@ end
 
 # 8.8 3-D isopleth surface atop a world map
 
-![](img/fig_8_8.gif){width="640" height="512"}
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_8.png|alt=Figure_8.8]]
 
 GAMAP can also print a 3-D isocontour surface over a world map.
 
@@ -963,7 +961,7 @@ In GAMAP v2-10, the above code was released GAMAP routine MAKE_RESTART.
 
 # 8.12 Using CTM_PLOT to produce figures for journals
 
-![](img/fig_8_12.gif){width="612" height="792"}
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_12.png|alt=Figure_8.12]]
 
 Some journals now require figures be submitted in PostScript format, and
 that they be made to a certain size, and have a certain margin spacing
@@ -1491,11 +1489,7 @@ prompt:
 IDL> usage, 'ncdf_read'
 ```
 
-\
-
-![](img/black_rule.jpg){width="100%" height="2"}
-
-[]{#8.18}8.18 Difference plots with ctm_plotdiff.pro
+#8.18 Difference plots with ctm_plotdiff.pro
 
 ![](img/fig_8_18.png){width="640" height="464"}
 
@@ -1778,11 +1772,9 @@ The calling sequence that produced the above plot is:
       Title=Title                   ; Specify the plot title
 ```
 
-![](img/black_rule.jpg){width="100%" height="2"}
+# 8.20 Finding grid boxes which belong to a particular country
 
-[]{#8.20}8.20 Finding grid boxes which belong to a particular country
-
-![](img/fig_8_20.png){width="640" height="512"}
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_20.png|alt=Figure_8.20]]
 
 GAMAP helper function FIND_CELLS_BY_COUNTRY can be used to return a mask
 array that indicates which grid boxes cover a particular country. The
