@@ -118,31 +118,29 @@ file](http://wiki.geos-chem.org/Preparing_data_files_for_use_with_HEMCO)s.
 This is a regular netCDF file which adheres to a standard set of
 dimension and attribute names. In particular:
 
-  1.  Standard names for dimensions:
+1. Standard names for dimensions:
+```text
+    time: minutes, days, or years from a specified reference time
+    lev:  # of levels in grid
+    lat:  # of latitudes in grid
+    lon:  # of longitudes in grid
+```
+2.  Each index array has the same name as its dimension. Therefore,
+    the lon dimension is used to define the lon index array, etc.
 
-    -   `time` (minutes, days, or years from a specified reference time)
-    -   `lev` (# of levels in grid)
-    -   `lat` (# of latitudes in grid)
-    -   `lon` (# of longitudes in grid)
+3.  Also index array values must be listed as monotonically  increasing or decreasing.
 
-  2.  Each index array has the same name as its dimension. Therefore,
-      the lon dimension is used to define the lon index array, etc.
+4.  Standard attribute names for each variable stored in the netCDF file. In particular, the most important of these are:
+```text
+   long_name : A longer description of the variable and what it represents.
+   units     : The units carried by the variable.
+```
 
-  3.  Also index array values must be listed as monotonically
-      increasing or decreasing.
-
-  4.  Standard attribute names for each variable stored in the netCDF
-      file. In particular, the most important of these are:
-
-    -   `long_name`: A longer description of the variable and what it represents.
-    -   `units`: The units carried by the variable.
-
-  5.  The time dimension should also have a calendar attribute, which
-      may be:
-
-    -   `gregorian`: Describes a gregorian calendar with leap years
-        (used by GEOS-Chem)
-    -   `noleap`: Describes a 365 day calendar w/o leap years.
+5. The time dimension should also have a calendar attribute, which may be:
+```text
+   gregorian : Describes a gregorian calendar with leap years (used by GEOS-Chem)
+   noleap    : Describes a 365 day calendar w/o leap years.
+```
 
 ## 6.3.2 Reading COARDS-compliant netCDF files
 
@@ -229,59 +227,59 @@ category     string        The diagnostics name
 
 tracer       fix           A number identifying a tracer.  This number
                            corresponds to the CTM tracers but can be
-						   offset by multiples of a large number such
-						   as 100 or 1000; (information on all tracers
-						   is stored in tracerinfo.dat)
+			   offset by multiples of a large number such
+			   as 100 or 1000; (information on all tracers
+			   is stored in tracerinfo.dat)
 
 tracername*   string       The (full) name of the tracer as stored in
                            tracerinfo.dat 
 
 tau0, tau1   2 x double    The tau values indicating the model time
                            (e.g. hours since 0 GMT 1/1/1985).  In
-						   general, GAMAP uses *tau0* rather than
-						   *tau1* to identify data records.
+			   general, GAMAP uses *tau0* rather than
+			   *tau1* to identify data records.
 
 scale        float         A scale factor that is applied to the
                            data.  Upon reading, the data is scaled
-						   automatically (a) to accomodate the scale
-						   factor stored in the punch file header, (b)
-						   to convert the data to the default unit
-						   given in tracerinfo.dat. Therefore, *scale*
-						   will usually have a value of 1.  
+			   automatically (a) to accomodate the scale
+			   factor stored in the punch file header, (b)
+			   to convert the data to the default unit
+			   given in tracerinfo.dat. Therefore, *scale*
+			   will usually have a value of 1.  
 
 unit         string        The physical unit of the data (e.g. `ppbv').  
                            Units can be converted with CTM_CONVERT_UNIT. 
 
 format       string        A format string describing the ASCII format
                            of the data (e.g. `(12F6.2)').  Takes the
-						   value `binary' for binary data files.  If
-						   the data is free-format, leave this field empty. 
+			   value `binary' for binary data files.  If
+			   the data is free-format, leave this field empty. 
 
 status       fix           0 indicates data not read, 
                            1 indicates data read.  This field is used in
-						   ctm_get_data.pro to specifically select
-						   (un)read data records.
-						   Convention: 2 indicates either loaded or
-						   unloaded data.
+			   ctm_get_data.pro to specifically select
+			   (un)read data records.
+			   Convention: 2 indicates either loaded or
+			   unloaded data.
 
 dim          4 x fix       Dimensions of the data array: 
                            dim[0]=NI, 
-						   dim[1]=NJ, 
-						   dim[2]=NL,
-						   dim[3]=ntimesteps.
-						   This is important to correctly assign a 2D
-						   field to LON-LAT or LON-ALT or LAT-ALT.  If
-						   a dimension is not present, the respective
-						   field can be either 0 or 1.
+			   dim[1]=NJ, 
+			   dim[2]=NL,
+			   dim[3]=ntimesteps.
+			   This is important to correctly assign a 2D
+			   field to LON-LAT or LON-ALT or LAT-ALT.  If
+			   a dimension is not present, the respective
+			   field can be either 0 or 1.
 
 first        3 x fix       First index stored in each dimension.
                            NOTE: these values are FORTRAN indices
-						   starting with 1 instead of 0 (which is the
-						   IDL convention). 
+			   starting with 1 instead of 0 (which is the
+			   IDL convention). 
 
 data         pointer       Points to a 1-D, 2-D, 3-D, or 4-D float
                            array. Access data as 
-						   data = *( datainfo[index].data ) 
+			   data = *( datainfo[index].data ) 
 ```
 
 Use function CREATE3DHSTRU to create new DATAINFO structure(s).
@@ -413,33 +411,33 @@ SIGMID      float array   Unitless sigma coordinate at the center of
 
 ETAEDGE     float array   For hybrid P-sigma coordinate data sets,
                           defines the unitless ETA coordinate at the 
-						  bottom edge of each vertical level.
+			  bottom edge of each vertical level.
 						  
-						  If ETAEDGE and ETAMID are defined, then
-						  SIGEDGE and SIGMID will be zero (and vice-versa).
+			  If ETAEDGE and ETAMID are defined, then
+			  SIGEDGE and SIGMID will be zero (and vice-versa).
 
 ETAMID      float array   For hybrid P-sigma coordinate data sets, 
                           defines the unitless ETA coordinate at
-						  center of each vertical level.
-						  
-						  If ETAEDGE and ETAMID are defined, then
-						  SIGEDGE and SIGMID will be zero (and vice-versa).
+			  center of each vertical level.
+			  
+			  If ETAEDGE and ETAMID are defined, then
+			  SIGEDGE and SIGMID will be zero (and vice-versa).
 
 PEDGE       float array   Pressure at bottom edge of each vertical
                           level (computed from pressure values using a 
-						  fit to the US standard atmosphere)
+			  fit to the US standard atmosphere)
 
 PMID        float array   Pressure at center of each vertical level 
                           (computed from pressure values using a fit
-						  to the US standard atmosphere)
+			  to the US standard atmosphere)
 
 ZEDGE       float array   Altitude at bottom edge of each vertical
-                          level  (computed from pressure values using
-						  a fit to the US Standard Atmosphere)
+                          level (computed from pressure values using
+			  a fit to the US Standard Atmosphere)
 
 ZMID        float array   Altitude at center of each vertical level 
                           (computed from pressure values using a fit
-						  to the US Standard Atmosphere)
+			  to the US Standard Atmosphere)
 ```
 
 The computation of pressures and altitudes may at some point be improved
@@ -469,7 +467,6 @@ This file is only read once, however, it can be reloaded with:
 ```IDL
 IDL> ctm_tracerinfo, /force_reading
 ```
-
 You can pass either a tracer name or number to ctm_tracerinfo.pro.
 
 ## 6.8.1 Structure Tag Names for TRACERINFO
@@ -490,11 +487,11 @@ molc       float    Number of carbon atoms (used to convert ppbv to ppbC).
 
 scale      float    Scale factor that must be applied to convert 
                     output to standard unit given in tracerinfo.unit. 
-					NOTE: This relies on consistent output within all models!
+		    NOTE: This relies on consistent output within all models!
 
 unit       string   Standard unit that shall be used for display of
                     data for this tracer.  Units can be converted with
-					ctm_convert_unit (still in progress\...) 
+		    ctm_convert_unit (still in progress\...) 
 
 is_edged   long     Is this tracer defined on level edges?
 ```
@@ -534,11 +531,11 @@ maxtracer   fix      OBSOLETE
 
 offset      fix      An offset (multiple of 100 or 1000) that is added
                      to the tracer number as stored in the output file
-					 to uniquely identify the quantity. 
+		     to uniquely identify the quantity. 
 					 
 spacing     fix      The interval (usually a number like 100 or 1000)
                      that will be added internally to tracer numbers
-				     in order to separate tracers from different diagnostics. 
+		     in order to separate tracers from different diagnostics. 
 ```
 
 NOTE: IDL fix = Fortran INTEGER\*2.
