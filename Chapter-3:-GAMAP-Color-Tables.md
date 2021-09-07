@@ -1129,7 +1129,7 @@ chooses a suitable power of 10 and prints the multiplicative factor in
 the colorbar units. This is like the default behavior of Matlab plot
 command. The attached png file illustrates this new feature.
 
-[[http://github.com/geoschem/gamap-manual/blob/main/doc/img/tvmap-cbscale.png|alt=tvmap-cbscale]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/tvmap-cbscale.png|alt=tvmap-cbscale]]
 
 ## 3.5. Color Table References
 
