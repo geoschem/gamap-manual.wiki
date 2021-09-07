@@ -208,7 +208,7 @@ as last time. This is a great timesaver.
 
 # 8.3 Longitude line plot of data averaged over latitude and altitude
 
-[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_3.png|alt=Figure_8.3]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/fig_8_3.png|alt=Figure_8.3]]
 
 With GAMAP you can average (or total) in more than one dimension at the
 same time. The above plot is a line plot (using the same data as in
