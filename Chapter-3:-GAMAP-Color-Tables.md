@@ -634,7 +634,7 @@ IDL> myct, /BuWhRd, /verbose
 
 Color index numbers (with drawing colors):
 
-[[https://github.com/geoschemgamap-manual/blob/main/doc/img/BuWhRd_v211.png|alt=BuWhRd_v211]]
+[[https://github.com/geoschem/gamap-manual/blob/main/doc/img/BuWhRd_v211.png|alt=BuWhRd_v211]]
 
 Color shade plot:
 
